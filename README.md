@@ -21,6 +21,7 @@ Each skill folder contains:
 | [tron-add-wallet-adapter](./tronwallet-adapter/tron-add-wallet-adapter/) | [tronwallet-adapter](https://github.com/tronweb3/tronwallet-adapter) | Add a new native TRON wallet adapter end-to-end: provider research → requirements → plan → implementation → tests → registration → docs → demo integration             |
 | [wallet-e2e-testing](./tronwallet-adapter/wallet-e2e-testing/)           | [tronwallet-adapter](https://github.com/tronweb3/tronwallet-adapter) | Automated E2E wallet testing with Playwright + mock provider injection: connect, sign, switch chain, events — 41 tests across EVM & TRON adapters                      |
 | [audit-logic-bugs](./tronwallet-adapter/audit-logic-bugs/)               | [tronwallet-adapter](https://github.com/tronweb3/tronwallet-adapter) | Audit a package or directory for semantic defects — lifecycle, async cleanup, state-machine and cancellation bugs — reporting only findings reproduced by running code |
+| [pre-open-source-audit](./general/pre-open-source-audit/)                | General (Web3 / JS / TS repos)                                       | Adversarial pre-open-source and pre-deployment audit covering wallet/crypto safety, full Git history privacy, licenses, lockfiles, build outputs, CI, and live headless browser checks |
 
 ## How to Use
 
@@ -43,6 +44,10 @@ Each `SKILL.md` is also a perfectly good human-readable runbook. Follow the phas
 ```
 skills/
 ├── README.md                          # This file
+├── general/                           # Cross-project Web3 / JS / TS skills
+│   └── pre-open-source-audit/         # Pre-open-source & pre-deployment security/compliance audit
+│       ├── README.md                  # Usage & audit scope overview
+│       └── SKILL.md                   # Skill definition for AI agents
 └── tronwallet-adapter/                # Skills for the tronwallet-adapter project
     ├── evm-add-wallet-adapter/        # Add a new EVM wallet adapter
     │   ├── SKILL.md                   # Workflow definition
